@@ -26,14 +26,17 @@ export default function App(){
   ClassName="asdas"
   Profession="nemtom"></Student>)
 }*/
-
+import './App.css'
 function ProductCard({nev, gyarto, ar, raktaron }){
   return(
     <>
-    <h1>{nev}</h1>
-    <h2>{gyarto}</h2>
-    <h3>{ar}</h3>
-    <h4>{raktaron}</h4>
+    <div className='miujsag'>
+      <h1>{nev}</h1>
+      <p>{gyarto}</p>
+      <p>{ar}</p>
+      <p>{raktaron}</p>
+    </div>
+    
     </>
   )
 }
